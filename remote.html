@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Simple Remote — Wireless keyboard and remote control for Mac and Windows by Aung Myin Thu.">
+  <meta name="theme-color" content="#ffffff" id="themeMeta">
+  <title>Simple Remote — Aung Myin Thu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Aung Myin Thu home">Aung Myin Thu<span>.</span></a>
+    <div class="header-right">
+      <div class="header-controls">
+        <button id="langToggle" class="control-btn" type="button" aria-label="Switch language">MM</button>
+        <button id="themeToggle" class="control-btn icon-btn" type="button" aria-label="Toggle dark or light mode">⏾</button>
+      </div>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html#about" data-i18n="nav_about">About</a>
+      <a href="index.html#focus" data-i18n="nav_focus">Focus</a>
+      <a href="index.html#education" data-i18n="nav_education">Education</a>
+      <a href="index.html#projects" data-i18n="nav_projects">Projects</a>
+      <a class="nav-contact" href="index.html#contact"><span class="btn-label" data-i18n="nav_contact">Contact</span> <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main class="section-wrap project-detail-main">
+    <a class="text-link back-link" href="index.html#projects" data-i18n="back_projects">← Back to Projects</a>
+
+    <div class="project-detail-header">
+      <span class="small-kicker" data-i18n="remote_kicker">DESKTOP APP · MAC &amp; WINDOWS</span>
+      <h1 data-i18n-html="remote_heading">Simple Remote<span class="accent">.</span></h1>
+      <p class="hero-description project-detail-desc" data-i18n="remote_desc">
+        Turn your phone into a responsive wireless keyboard and remote controller for Mac and Windows. Connect easily via QR code or PIN over Wi-Fi and type in Myanmar Unicode, English, or Emoji.
+      </p>
+    </div>
+
+    <div class="project-preview-box">
+      <img src="assets/srads.JPG" alt="Simple Remote App Preview" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+      <div class="project-preview-fallback" style="display: none;">
+        <span class="fallback-icon">🖼️</span>
+        <span class="fallback-text" data-i18n="remote_preview_fallback">Preview image not available.</span>
+      </div>
+    </div>
+
+    <div class="project-detail-actions">
+      <a class="button button-dark" href="https://github.com/aungmyinthuz/simple-remote/releases" target="_blank" rel="noreferrer">
+        <span class="btn-label" data-i18n="remote_btn_primary">View GitHub Releases</span> <span>↗</span>
+      </a>
+    </div>
+  </main>
+
+  <footer class="footer section-wrap">
+    <a class="brand" href="index.html">Aung Myin Thu<span>.</span></a>
+    <span>© <span id="year"></span> <span data-i18n="footer_rights">Aung Myin Thu.</span></span>
+    <a href="#" class="back-top" data-i18n="back_top">BACK TO TOP ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

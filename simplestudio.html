@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Simple Studio — Sharing tech, AI & digital creations by Aung Myin Thu.">
+  <meta name="theme-color" content="#ffffff" id="themeMeta">
+  <title>Simple Studio — Aung Myin Thu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Aung Myin Thu home">Aung Myin Thu<span>.</span></a>
+    <div class="header-right">
+      <div class="header-controls">
+        <button id="langToggle" class="control-btn" type="button" aria-label="Switch language">MM</button>
+        <button id="themeToggle" class="control-btn icon-btn" type="button" aria-label="Toggle dark or light mode">⏾</button>
+      </div>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html#about" data-i18n="nav_about">About</a>
+      <a href="index.html#focus" data-i18n="nav_focus">Focus</a>
+      <a href="index.html#education" data-i18n="nav_education">Education</a>
+      <a href="index.html#projects" data-i18n="nav_projects">Projects</a>
+      <a class="nav-contact" href="index.html#contact"><span class="btn-label" data-i18n="nav_contact">Contact</span> <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main class="section-wrap" style="padding-top: 56px; padding-bottom: 96px;">
+    <a class="text-link" href="index.html#projects" data-i18n="back_projects">← Back to Projects</a>
+
+    <!-- Project Hero / Overview -->
+    <div style="margin-top: 32px; max-width: 720px;">
+      <span class="small-kicker" data-i18n="studio_kicker">CREATIVE STUDIO · TECH &amp; AI CONTENT</span>
+      <h1 data-i18n-html="studio_heading" style="font-family: 'Manrope', 'Noto Sans Myanmar', sans-serif; font-size: clamp(36px, 5vw, 56px); font-weight: 800; letter-spacing: -2px; line-height: 1.12; margin: 14px 0 20px;">
+        Simple Studio<span class="accent">.</span>
+      </h1>
+      <p class="hero-description" data-i18n="studio_desc" style="max-width: 640px;">
+        Simple Studio is a creative space focused on turning complex tech and software ideas into clean, practical tools and easy-to-follow digital content. Built to share AI workflows, tutorials, and everyday software experiments in a clear, approachable format.
+      </p>
+
+      <div class="hero-actions" style="margin-top: 28px; flex-wrap: wrap;">
+        <a class="button button-dark" href="https://www.tiktok.com/@aungmyinthuz" target="_blank" rel="noreferrer">
+          <span class="btn-label" data-i18n="studio_btn_tiktok">Watch on TikTok</span> <span>↗</span>
+        </a>
+        <a class="button button-dark" href="https://www.facebook.com/aungmyinthuz" target="_blank" rel="noreferrer">
+          <span class="btn-label" data-i18n="studio_btn_fb">Watch on Facebook</span> <span>↗</span>
+        </a>
+        <a class="button button-dark" href="https://www.youtube.com/@SimpleStudio-AMT" target="_blank" rel="noreferrer">
+          <span class="btn-label" data-i18n="studio_btn_yt">Watch on YouTube</span> <span>↗</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- What Simple Studio Covers -->
+    <div style="margin-top: 72px;">
+      <div class="section-label"><span>01</span> <span data-i18n="studio_sec_1">WHAT WE CREATE</span></div>
+      <div class="focus-grid">
+        <article class="focus-card">
+          <span class="card-number" data-i18n="studio_c1_num">01 / TUTORIALS</span>
+          <div class="line-icon">▶</div>
+          <h3 data-i18n="studio_c1_title">Tech &amp; AI Guides</h3>
+          <p data-i18n="studio_c1_desc">Step-by-step tutorials breaking down AI tools, productivity workflows, and useful digital tricks for everyday users.</p>
+        </article>
+
+        <article class="focus-card">
+          <span class="card-number" data-i18n="studio_c2_num">02 / SOFTWARE</span>
+          <div class="line-icon">{ }</div>
+          <h3 data-i18n="studio_c2_title">Practical Tools</h3>
+          <p data-i18n="studio_c2_desc">Lightweight web and desktop mini-apps built to solve real daily tasks without unnecessary complexity.</p>
+        </article>
+
+        <article class="focus-card">
+          <span class="card-number" data-i18n="studio_c3_num">03 / VISUALS</span>
+          <div class="line-icon">✳</div>
+          <h3 data-i18n="studio_c3_title">Digital Storytelling</h3>
+          <p data-i18n="studio_c3_desc">Short-form videos, visual explainers, and creative media designed to make modern technology easy to understand.</p>
+        </article>
+      </div>
+    </div>
+
+    <!-- Highlights / Roadmap -->
+    <div style="margin-top: 72px;">
+      <div class="section-label"><span>02</span> <span data-i18n="studio_sec_2">COMING SOON...</span></div>
+    </div>
+  </main>
+
+  <footer class="footer section-wrap">
+    <a class="brand" href="index.html">Aung Myin Thu<span>.</span></a>
+    <span>© <span id="year"></span> <span data-i18n="footer_rights">Aung Myin Thu.</span></span>
+    <a href="#" class="back-top" data-i18n="back_top">BACK TO TOP ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
