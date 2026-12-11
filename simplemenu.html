@@ -1,7 +1,9 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
-  <meta charset="UTF-8">
+    <link rel="icon" type="image/png" sizes="256x256" href="favicon.png">
+  <link rel="shortcut icon" href="favicon.ico">
+<meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Simple Menu — Clean, clutter-free digital menu and ordering concept by Aung Myin Thu.">
   <meta name="theme-color" content="#ffffff" id="themeMeta">
@@ -10,76 +12,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <style>
-    .menu-demo-card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 4px;
-      padding: 28px;
-      margin-top: 24px;
-    }
-    .menu-demo-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      padding-bottom: 18px;
-      border-bottom: 1px solid var(--line);
-    }
-    .menu-tabs {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .menu-tab {
-      border: 1px solid var(--line);
-      background: var(--soft);
-      color: var(--muted);
-      padding: 7px 13px;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.6px;
-      border-radius: 3px;
-      cursor: pointer;
-      transition: 0.2s;
-    }
-    .menu-tab.active, .menu-tab:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-    .menu-items-list {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 14px;
-      margin-top: 20px;
-    }
-    .menu-sample-item {
-      border: 1px solid var(--line);
-      background: var(--soft);
-      padding: 16px 18px;
-      border-radius: 3px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 14px;
-    }
-    .menu-sample-item h4 {
-      font-size: 14px;
-      margin-bottom: 4px;
-    }
-    .menu-sample-item p {
-      font-size: 11.5px;
-      color: var(--muted);
-    }
-    .menu-price {
-      font-family: "Manrope", sans-serif;
-      font-weight: 800;
-      font-size: 13px;
-      color: var(--accent);
-      white-space: nowrap;
-    }
-  </style>
+  
 </head>
 <body>
   <header class="site-header">
@@ -87,7 +20,7 @@
     <div class="header-right">
       <div class="header-controls">
         <button id="langToggle" class="control-btn" type="button" aria-label="Switch language">MM</button>
-        <button id="themeToggle" class="control-btn icon-btn" type="button" aria-label="Toggle dark or light mode">⏾</button>
+        <button id="themeToggle" class="control-btn icon-btn" type="button" aria-label="Toggle dark or light mode">⏾︎</button>
       </div>
       <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
         <span></span><span></span>
@@ -98,12 +31,12 @@
       <a href="index.html#focus" data-i18n="nav_focus">Focus</a>
       <a href="index.html#education" data-i18n="nav_education">Education</a>
       <a href="index.html#projects" data-i18n="nav_projects">Projects</a>
-      <a class="nav-contact" href="index.html#contact"><span class="btn-label" data-i18n="nav_contact">Contact</span> <span>↗</span></a>
+      <a class="nav-contact" href="index.html#contact"><span class="btn-label" data-i18n="nav_contact">Contact</span> <span>↗︎</span></a>
     </nav>
   </header>
 
   <main class="section-wrap" style="padding-top: 56px; padding-bottom: 96px;">
-    <a class="text-link" href="index.html#projects" data-i18n="back_projects">← Back to Projects</a>
+    <a class="text-link" href="index.html#projects" data-i18n="back_projects">←︎ Back to Projects</a>
 
     <!-- Project Hero / Overview -->
     <div style="margin-top: 32px; max-width: 720px;">
@@ -116,103 +49,16 @@
       </p>
 
       <div class="hero-actions" style="margin-top: 28px; flex-wrap: wrap;">
-        <a class="button button-dark" href="#menu-preview">
-          <span class="btn-label" data-i18n="menu_btn_preview">Interactive Demo Preview</span> <span>↓</span>
+        <a class="button button-dark" href="index.html#contact">
+          <span class="btn-label" data-i18n="menu_btn_preview">Inquire About Project</span> <span>↓︎</span>
         </a>
-        <a class="text-link" href="index.html#contact">
-          <span class="btn-label" data-i18n="menu_btn_contact">Inquire About Project</span> <span>↗</span>
-        </a>
+      
       </div>
     </div>
-
-    <!-- Core Concept Cards -->
-    <div style="margin-top: 72px;">
-      <div class="section-label"><span>01</span> <span data-i18n="menu_sec_1">CORE CONCEPT &amp; FEATURES</span></div>
-      <div class="focus-grid">
-        <article class="focus-card">
-          <span class="card-number" data-i18n="menu_c1_num">01 / BROWSING</span>
-          <div class="line-icon">☰</div>
-          <h3 data-i18n="menu_c1_title">Clean &amp; Fast Layout</h3>
-          <p data-i18n="menu_c1_desc">Organized categories and clutter-free item cards so customers can find dishes and drinks in seconds.</p>
-        </article>
-
-        <article class="focus-card">
-          <span class="card-number" data-i18n="menu_c2_num">02 / CLARITY</span>
-          <div class="line-icon">◈</div>
-          <h3 data-i18n="menu_c2_title">Transparent Pricing</h3>
-          <p data-i18n="menu_c2_desc">Clear item descriptions, portion options, and instant total calculations without confusion.</p>
-        </article>
-
-        <article class="focus-card">
-          <span class="card-number" data-i18n="menu_c3_num">03 / ORDERING</span>
-          <div class="line-icon">✳</div>
-          <h3 data-i18n="menu_c3_title">Smooth Order Flow</h3>
-          <p data-i18n="menu_c3_desc">Mobile-first experience designed for quick table QR scanning and effortless order selection.</p>
-        </article>
-      </div>
-    </div>
-
-    <!-- Interactive Layout Concept Preview -->
-    <div id="menu-preview" style="margin-top: 72px;">
-      <div class="section-label"><span>02</span> <span data-i18n="menu_sec_2">DEVELOPMENT STATUS</span></div>
-      <div class="education-list">
-        <div class="education-row">
-          <div>
-            <span class="small-kicker" data-i18n="menu_s1_kicker">CURRENT STAGE</span>
-            <h2 data-i18n="menu_s1_title">UI Prototype &amp; Interactive Menu Flow</h2>
-            <p class="education-place" data-i18n="menu_s1_desc">Refining responsive mobile menu layouts, category filtering, and quick order summary interactions.</p>
-          </div>
-          <span class="education-mark">WIP</span>
-        </div>
-      </div>
-
-      <div class="menu-demo-card">
-        <div class="menu-demo-top">
-          <span class="small-kicker">SAMPLE UI LAYOUT · TABLE 04</span>
-          <div class="menu-tabs" id="demoTabs">
-            <button type="button" class="menu-tab active" data-cat="all">All</button>
-            <button type="button" class="menu-tab" data-cat="coffee">Coffee</button>
-            <button type="button" class="menu-tab" data-cat="food">Food</button>
-          </div>
-        </div>
-        <div class="menu-items-list" id="demoList">
-          <div class="menu-sample-item" data-cat="coffee">
-            <div>
-              <h4>Iced Americano</h4>
-              <p>Double shot espresso over chilled water</p>
-            </div>
-            <span class="menu-price">3,500 Ks</span>
-          </div>
-          <div class="menu-sample-item" data-cat="coffee">
-            <div>
-              <h4>Caramel Latte</h4>
-              <p>Fresh steamed milk with house caramel</p>
-            </div>
-            <span class="menu-price">4,500 Ks</span>
-          </div>
-          <div class="menu-sample-item" data-cat="food">
-            <div>
-              <h4>Shan Noodles</h4>
-              <p>Traditional sticky noodles with chicken</p>
-            </div>
-            <span class="menu-price">4,000 Ks</span>
-          </div>
-          <div class="menu-sample-item" data-cat="food">
-            <div>
-              <h4>Crispy Chicken Burger</h4>
-              <p>Brioche bun, house sauce &amp; fries</p>
-            </div>
-            <span class="menu-price">6,500 Ks</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </main>
-
   <footer class="footer section-wrap">
     <a class="brand" href="index.html">Aung Myin Thu<span>.</span></a>
     <span>© <span id="year"></span> <span data-i18n="footer_rights">Aung Myin Thu.</span></span>
-    <a href="#" class="back-top" data-i18n="back_top">BACK TO TOP ↑</a>
+    <a href="#" class="back-top" data-i18n="back_top">BACK TO TOP ↑︎</a>
   </footer>
 
   <script src="script.js"></script>

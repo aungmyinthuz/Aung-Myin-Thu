@@ -85,8 +85,8 @@ const translations = {
       "I’m always interested in learning, collaborating and connecting with people in content creation and technology.",
     link_email: "Email",
     footer_rights: "Aung Myin Thu.",
-    back_top: "BACK TO TOP ↑",
-    back_projects: "← Back to Projects",
+    back_top: "BACK TO TOP ↑︎",
+    back_projects: "←︎ Back to Projects",
 
     // Simple Remote Page
     remote_kicker: "DESKTOP APP · MAC & WINDOWS",
@@ -143,7 +143,8 @@ const translations = {
     menu_s1_kicker: "CURRENT STAGE",
     menu_s1_title: "UI Prototype & Interactive Menu Flow",
     menu_s1_desc:
-      "Refining responsive mobile menu layouts, category filtering, and quick order summary interactions."
+      "Refining responsive mobile menu layouts, category filtering, and quick order summary interactions.",
+    proj_4_desc: "An Nee AI assistant is a smart virtual companion that understands, learns, and helps you through natural conversations."
   },
 
   mm: {
@@ -173,7 +174,7 @@ const translations = {
 
     sec_about_label: "ကျွန်တော့်အကြောင်း",
     about_heading: 'ယနေ့ လေ့လာမည်။<br><span class="serif">မနက်ဖြန် တည်ဆောက်မည်။</span>',
-    about_lead: "ကျွန်တော်က အောင်မြင်သူ (ပိုရှမ်းအောင်) ဖြစ်ပါသည်။",
+    about_lead: "ကျွန်တော်က အောင်မြင့်သူ (ပိုရှမ်းအောင်) ဖြစ်ပါသည်။",
     about_p1:
       "ကိုယ်တိုင်လေ့လာထားသော web development နှင့် AI-assisted နည်းလမ်းများမှတစ်ဆင့် ဆော့ဖ်ဝဲလ်တည်ဆောက်မှုနှင့် creative media ဖန်တီးမှုတို့ကို ပေါင်းစပ်လုပ်ဆောင်လျက်ရှိပါသည်။ နေ့စဉ်သုံး web နှင့် desktop tool များ တည်ဆောက်ခြင်းအပြင် နည်းပညာကို လူတိုင်းလွယ်ကူစွာ နားလည်စေရန် သင်ခန်းစာများနှင့် digital content များကို ဖန်တီးလျက်ရှိပါသည်။",
     about_p2:
@@ -231,9 +232,9 @@ const translations = {
     contact_desc:
       "Content creation နှင့် နည်းပညာနယ်ပယ်မှ မိတ်ဆွေများနှင့် အတူလေ့လာရန်၊ ပူးပေါင်းဆောင်ရွက်ရန် အမြဲကြိုဆိုလျက်ရှိပါသည်။",
     link_email: "အီးမေးလ်",
-    footer_rights: "အောင်မြင်သူ။",
-    back_top: "အပေါ်သို့ ပြန်သွားရန် ↑",
-    back_projects: "← ပရောဂျက်များသို့ ပြန်သွားရန်",
+    footer_rights: "အောင်မြင့်သူ။",
+    back_top: "အပေါ်သို့ ပြန်သွားရန် ↑︎",
+    back_projects: "←︎ ပရောဂျက်များသို့ ပြန်သွားရန်",
 
     // Simple Remote Page
     remote_kicker: "DESKTOP APP · MAC & WINDOWS",
@@ -290,7 +291,8 @@ const translations = {
     menu_s1_kicker: "လက်ရှိအဆင့်",
     menu_s1_title: "UI Prototype နှင့် Interactive Menu စနစ်",
     menu_s1_desc:
-      "မိုဘိုင်းဖုန်းဖြင့် အသုံးပြုရလွယ်ကူသော menu ဒီဇိုင်း၊ အမျိုးအစားခွဲခြားမှုနှင့် မှာယူမှုစာရင်း စနစ်များကို အသေးစိတ် ပြင်ဆင်တည်ဆောက်လျက်ရှိပါသည်။"
+      "မိုဘိုင်းဖုန်းဖြင့် အသုံးပြုရလွယ်ကူသော menu ဒီဇိုင်း၊ အမျိုးအစားခွဲခြားမှုနှင့် မှာယူမှုစာရင်း စနစ်များကို အသေးစိတ် ပြင်ဆင်တည်ဆောက်လျက်ရှိပါသည်။",
+    proj_4_desc: "Nee AI Assistant ဆိုတာ လူတွေနဲ့ သဘာဝကျကျ စကားပြောဆိုနိုင်ပြီး၊ နားလည်သင်ယူနိုင်ကာ လိုအပ်တဲ့အကူအညီတွေကို ပေးစွမ်းနိုင်တဲ့ ဉာဏ်ရည်မြင့် Virtual အဖော်တစ်ဦး ဖြစ်ပါတယ်။"
   }
 };
 
